@@ -1,0 +1,8 @@
+send high prio alert notification to device_token_1
+             You spent 10.0 EUR at description
+             deeplink null
+             custom data {notification_event_name=event_1, custom_key_1=custom_value_1, android_channel_id=high_priority, android_priority=high}
+send high prio alert notification to device_token_2
+             You spent 10.0 EUR at description
+             deeplink null
+             custom data {notification_event_name=event_1, custom_key_1=custom_value_1, android_channel_id=high_priority, android_priority=high}

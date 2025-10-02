@@ -1,0 +1,3 @@
+Throwing exception for device device_token_1
+send silent alert notification to device_token_2
+             custom data {notification_event_name=event-1}
